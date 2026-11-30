@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Study Planner</h2>
+
+            <nav>
+                <a href="#dashboard">Dashboard</a>
+                <a href="#tasks">My Tasks</a>
+                <a href="#timer">Focus Timer</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Dashboard -->
+            <section id="dashboard">
+                <h1>Welcome to Study Planner</h1>
+                <p>Plan your studies and stay focused!</p>
+
+                <div class="card">
+                    <h3>Today's Progress</h3>
+                    <p id="progress-text">0% Completed</p>
+
+                    <div class="progress-bar">
+                        <div id="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Daily Motivation</h3>
+                    <p id="quote">Loading motivation...</p>
+                </div>
+            </section>
+
+            <!-- Tasks -->
+            <section id="tasks">
+                <h2>My Study Tasks</h2>
+
+                <form id="task-form">
+                    <input type="text" id="task-input" placeholder="Enter your study task">
+                    <button type="submit">Add Task</button>
+                </form>
+
+                <ul id="task-list"></ul>
+            </section>
+
+            <!-- Timer -->
+            <section id="timer">
+                <h2>Focus Timer</h2>
+
+                <div class="card timer-card">
+                    <h1 id="timer-display">25:00</h1>
+
+                    <button id="start-btn">Start</button>
+                    <button id="pause-btn">Pause</button>
+                    <button id="reset-btn">Reset</button>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
